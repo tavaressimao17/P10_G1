@@ -3,7 +3,7 @@
 #include <string.h>
 #include <math.h>
 
-#define VERSAO 2
+#define VERSAO 3
 #define MAX_SENSORES 10
 #define MAX_LEITURAS 20
 #define ADC_MAX 1023.0f
