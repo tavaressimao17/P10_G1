@@ -3,7 +3,7 @@
 #include <string.h>
 #include <math.h>
 
-#define PASSO 2
+#define PASSO 3
 #define ADC_MAX 1023.0f
 
 typedef struct {
